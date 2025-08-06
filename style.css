@@ -1,0 +1,81 @@
+:root{
+    font-family: "Open Sans", sans-serif;
+    line-height: 150%;
+}
+
+
+#page{
+    box-sizing: border-box;
+    width: 1280px;
+    padding: 65px;
+    background-color: #F5F4F0;
+    border-radius: 24px;
+    margin: 48px auto 28px;
+}
+
+span{
+    color: #E1624F;
+    font-weight: bold;
+}
+
+#description{
+    margin: 40px 0;
+}
+
+#description p
+{
+    text-align: center;
+}
+
+img{
+    border-radius: 28px;
+}
+
+p{
+    color:#333333;
+}
+
+#content{
+    border-style: solid;
+    border-width: 2px 0;
+    border-color: #D9D9D9;
+}
+
+.titulo{
+    padding: 64px 0;
+}
+
+.list{
+    padding-bottom: 40px;
+}
+
+.list span{
+    color:#333333;
+    font-weight: bold;
+}
+
+li{
+    font-weight: bold;
+}
+
+.Hist{
+    color:#0C51A7;
+}
+
+.Couple{
+    color:#591B98;
+}
+
+.Family{
+    color:#E5245E;
+}
+
+.Budget{
+    color:#E95E10;
+}
+
+footer{
+    padding-top: 40px;
+    text-align: center;
+    color:#333333;
+}
